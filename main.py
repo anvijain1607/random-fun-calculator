@@ -1,0 +1,37 @@
+
+
+
+print("RANDOM FUN CALCULATOR")
+import random
+import math
+lucky_number = random.randint(1, 10)
+print("Your lucky number is:", lucky_number)
+fun_choices = ["Play a game", "Solve a puzzle", "Read a story", "Draw something"]
+random_activity = random.choice(fun_choices)
+print("Random activity for today:", random_activity)
+print("\nGuess the secret number from 1 to 5!")
+secret_number = random.randint(1, 5)
+while True:
+    guess = int(input("Enter your guess: "))
+
+    if guess == secret_number:
+        print("Correct! You guessed the number.")
+        break
+    else:
+        print("Wrong guess. Try again!")
+
+decimal_number = float(input("Enter a decimal number: "))
+print("Ceiling value:", math.ceil(decimal_number))
+print("Floor value:", math.floor(decimal_number))
+x=int(input("Enter your first value for copysign: "))
+y=int(input("Enter your second value for copysign: "))
+print("copy sign result: ",math.copysign(x,y))
+negative_number = int(input("Enter a negative number: "))
+print("Absolute value:", math.fabs(negative_number))
+num1 = int(input("Enter first number for GCD: "))
+num2 = int(input("Enter second number for GCD: "))
+print("GCD is:", math.gcd(num1, num2))
+print("FUN CALCULATOR SUMMARY")
+print("Lucky Number:", lucky_number)
+print("Random Activity:", random_activity)
+print("Secret Number:", secret_number)
